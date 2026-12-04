@@ -28,15 +28,11 @@ The website relies on four small open-source libraries, each with one job:
 - [Pagefind](https://pagefind.app/), to search the [Blog](https://sljrobin.org/blog/) as you type
 - [KaTeX](https://katex.org/), to set the maths when the site is built
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/normalize-dark.svg">
-  <img src="readme/normalize-light.svg" alt="Four rules of modern-normalize, the browser's default beside the result: the system font instead of Times, no 8-pixel margin around the page, a box whose width includes its padding and border, and form controls in the page's own font">
-</picture>
+<img src="readme/normalize-light.svg#gh-light-mode-only" alt="Four rules of modern-normalize, the browser's default beside the result: the system font instead of Times, no 8-pixel margin around the page, a box whose width includes its padding and border, and form controls in the page's own font">
+<img src="readme/normalize-dark.svg#gh-dark-mode-only" alt="Four rules of modern-normalize, the browser's default beside the result: the system font instead of Times, no 8-pixel margin around the page, a box whose width includes its padding and border, and form controls in the page's own font">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/features-dark.webp">
-  <img src="readme/features-light.webp" alt="Three views of the site: a photograph of the cliffs of Étretat in the PhotoSwipe lightbox, the blog's search by Pagefind showing results for Kubernetes, and a formula about RSA set by KaTeX">
-</picture>
+<img src="readme/features-light.webp#gh-light-mode-only" alt="Three views of the site: a photograph of the cliffs of Étretat in the PhotoSwipe lightbox, the blog's search by Pagefind showing results for Kubernetes, and a formula about RSA set by KaTeX">
+<img src="readme/features-dark.webp#gh-dark-mode-only" alt="Three views of the site: a photograph of the cliffs of Étretat in the PhotoSwipe lightbox, the blog's search by Pagefind showing results for Kubernetes, and a formula about RSA set by KaTeX">
 
 ### Before It Goes Live
 
@@ -44,10 +40,8 @@ I use a [Rakefile](https://ruby.github.io/rake/doc/rakefile_rdoc.html) with a fe
 the repetitive ones. The one that puts the website live is `rake deploy`. It builds the site and checks it, and a single
 fault stops it before anything goes live. It works as follows.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/deploy-dark.svg">
-  <img src="readme/deploy-light.svg" alt="A hand-drawn diagram: rake deploy, then the build, then six checks side by side, then the search results read before going live, then the commit served by GitHub Pages">
-</picture>
+<img src="readme/deploy-light.svg#gh-light-mode-only" alt="A hand-drawn diagram: rake deploy, then the build, then six checks side by side, then the search results read before going live, then the commit served by GitHub Pages">
+<img src="readme/deploy-dark.svg#gh-dark-mode-only" alt="A hand-drawn diagram: rake deploy, then the build, then six checks side by side, then the search results read before going live, then the commit served by GitHub Pages">
 
 In more detail, the checks are:
 
@@ -68,10 +62,8 @@ In more detail, the checks are:
 
 As an avid reader who enjoys long blog posts, I wanted to give visitors a pleasant reading experience on my [blog](https://sljrobin.org/blog/). The first step was to lay out every page for its screen, from a wide monitor to a phone.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/responsive-dark.webp">
-  <img src="readme/responsive-light.webp" alt="The same post at 1280 pixels wide and on a 375-pixel phone, side by side">
-</picture>
+<img src="readme/responsive-light.webp#gh-light-mode-only" alt="The same post at 1280 pixels wide and on a 375-pixel phone, side by side">
+<img src="readme/responsive-dark.webp#gh-dark-mode-only" alt="The same post at 1280 pixels wide and on a 375-pixel phone, side by side">
 
 The blog posts follow the same approach, with a table of contents that follows the reader and marks the section being
 read. On smaller screens, it becomes a bar at the top.
@@ -80,10 +72,8 @@ In addition, as I try to [source](https://en.wikipedia.org/wiki/Citation) as muc
 archived copy (e.g., on [Archive.is](https://archive.is/) or the [Wayback Machine](https://web.archive.org/)). That way, a
 reference still works even when the page it cites has gone.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/blog-dark.webp">
-  <img src="readme/blog-light.webp" alt="Three views of a post: the contents list beside the text with the current section highlighted, the same list opened from the bar on a phone, and a source opened in place with its archived copy">
-</picture>
+<img src="readme/blog-light.webp#gh-light-mode-only" alt="Three views of a post: the contents list beside the text with the current section highlighted, the same list opened from the bar on a phone, and a source opened in place with its archived copy">
+<img src="readme/blog-dark.webp#gh-dark-mode-only" alt="Three views of a post: the contents list beside the text with the current section highlighted, the same list opened from the bar on a phone, and a source opened in place with its archived copy">
 
 ## Design
 
@@ -97,10 +87,8 @@ of [Sanzo Wada](https://en.wikipedia.org/wiki/Sanzo_Wada), the Japanese artist b
 [*A Dictionary of Color Combinations*](https://www.goodreads.com/book/show/140534069-a-dictionary-of-color-combinations), which I browsed on [sanzo-wada.dmbk.io](https://sanzo-wada.dmbk.io/). Every text color meets the [contrast ratios](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) the
 accessibility guidelines ask for, in both themes.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/palette-dark.svg">
-  <img src="readme/palette-light.svg" alt="The site's palette: the ground, text, muted text, titles, links, visited links, hairlines and highlighter of the light and dark themes, and the navy of the bands and the photography ground">
-</picture>
+<img src="readme/palette-light.svg#gh-light-mode-only" alt="The site's palette: the ground, text, muted text, titles, links, visited links, hairlines and highlighter of the light and dark themes, and the navy of the bands and the photography ground">
+<img src="readme/palette-dark.svg#gh-dark-mode-only" alt="The site's palette: the ground, text, muted text, titles, links, visited links, hairlines and highlighter of the light and dark themes, and the navy of the bands and the photography ground">
 
 ### Typography
 
@@ -109,10 +97,8 @@ Since day one, I've been a fan of [serif fonts](https://fonts.google.com/knowled
 comes from [Adobe](https://www.adobe.com/)'s [Source](https://github.com/adobe-fonts) family, whose serif, [sans](https://fonts.google.com/knowledge/glossary/sans_serif), and code faces were designed to
 work together. All four are served from the site itself, trimmed to what it uses, so pages stay light.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/fonts-dark.svg">
-  <img src="readme/fonts-light.svg" alt="The four faces compared at one size on one baseline, with each one's ascender, cap height, x-height and descender, then Goudy Bookletter 1911 for titles, Source Sans 3 for the interface, Source Serif 4 for running text and Source Code Pro for code">
-</picture>
+<img src="readme/fonts-light.svg#gh-light-mode-only" alt="The four faces compared at one size on one baseline, with each one's ascender, cap height, x-height and descender, then Goudy Bookletter 1911 for titles, Source Sans 3 for the interface, Source Serif 4 for running text and Source Code Pro for code">
+<img src="readme/fonts-dark.svg#gh-dark-mode-only" alt="The four faces compared at one size on one baseline, with each one's ascender, cap height, x-height and descender, then Goudy Bookletter 1911 for titles, Source Sans 3 for the interface, Source Serif 4 for running text and Source Code Pro for code">
 
 ### Icons
 
@@ -120,19 +106,15 @@ Icons play a key part in any website today. I used [Font Awesome](https://fontaw
 change, which led me to the [Doodle Icons](https://khushmeen.com/icons.html) by [Khushmeen](https://khushmeen.com),
 drawn by hand with a fine pen.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/icons-dark.svg">
-  <img src="readme/icons-light.svg" alt="A few of the Doodle Icons the site uses, grouped by what they do, each large and at the size of the text">
-</picture>
+<img src="readme/icons-light.svg#gh-light-mode-only" alt="A few of the Doodle Icons the site uses, grouped by what they do, each large and at the size of the text">
+<img src="readme/icons-dark.svg#gh-dark-mode-only" alt="A few of the Doodle Icons the site uses, grouped by what they do, each large and at the size of the text">
 
 When the set had no icon for something, such as the [GitHub mark](https://brand.github.com/foundations/logo), I took
 the [Font Awesome Free](https://fontawesome.com/search?ic=free) one and redrew it with [Rough.js](https://roughjs.com/),
 a small JavaScript library that draws shapes in a sketchy, hand-drawn style.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/marks-dark.svg">
-  <img src="readme/marks-light.svg" alt="The LinkedIn, GitHub and Instagram marks from Font Awesome Free, before and after Rough.js">
-</picture>
+<img src="readme/marks-light.svg#gh-light-mode-only" alt="The LinkedIn, GitHub and Instagram marks from Font Awesome Free, before and after Rough.js">
+<img src="readme/marks-dark.svg#gh-dark-mode-only" alt="The LinkedIn, GitHub and Instagram marks from Font Awesome Free, before and after Rough.js">
 
 <blockquote><p><sub>Doodle Icons are released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, and
 Font Awesome Free under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub></p></blockquote>
@@ -151,18 +133,14 @@ The first thing I wanted in the galleries of my photographs was maps. Each one i
 
 Each map is drawn in three steps, shown here on [Spain](https://sljrobin.org/photography/gallery/spain/)'s.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/map-steps-dark.webp">
-  <img src="readme/map-steps-light.webp" alt="Spain's map in three steps: the outline alone, then the rivers, then the numbered places with their leaders to the margin">
-</picture>
+<img src="readme/map-steps-light.webp#gh-light-mode-only" alt="Spain's map in three steps: the outline alone, then the rivers, then the numbered places with their leaders to the margin">
+<img src="readme/map-steps-dark.webp#gh-dark-mode-only" alt="Spain's map in three steps: the outline alone, then the rivers, then the numbered places with their leaders to the margin">
 
 As a couple of examples, here are the maps of the galleries from [France](https://sljrobin.org/photography/gallery/france/)
 and the [UK](https://sljrobin.org/photography/gallery/uk/).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/maps-dark.webp">
-  <img src="readme/maps-light.webp" alt="The maps at the foot of the France and UK galleries, side by side: rivers, numbered places and their keys">
-</picture>
+<img src="readme/maps-light.webp#gh-light-mode-only" alt="The maps at the foot of the France and UK galleries, side by side: rivers, numbered places and their keys">
+<img src="readme/maps-dark.webp#gh-dark-mode-only" alt="The maps at the foot of the France and UK galleries, side by side: rivers, numbered places and their keys">
 
 <blockquote><p><sub><a href="https://github.com/djaiss/mapsicon">mapsicon</a> is free to use with credit to its author,
 <a href="https://github.com/djaiss">Regis Freyd</a>.
@@ -175,14 +153,14 @@ attribution. <a href="https://www.naturalearthdata.com/">Natural Earth</a> is in
 I also added a few animations that run across the whole website. Some of them help the reader, others are there just
 for fun.
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="readme/gem-signature-dark.webp"><img src="readme/gem-signature-light.webp" width="33.33%" alt="The signature writing itself on the first page of a visit"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="readme/gem-back-to-top-dark.webp"><img src="readme/gem-back-to-top-light.webp" width="33.33%" alt="The back-to-top button leaving in a puff of hand-drawn clouds"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="readme/gem-theme-dark.webp"><img src="readme/gem-theme-light.webp" width="33.33%" alt="The switch at the foot of a page fading the site to its dark theme and back"></picture></p>
+<p><img src="readme/gem-signature-light.webp#gh-light-mode-only" width="33.33%" alt="The signature writing itself on the first page of a visit"><img src="readme/gem-signature-dark.webp#gh-dark-mode-only" width="33.33%" alt="The signature writing itself on the first page of a visit"><img src="readme/gem-back-to-top-light.webp#gh-light-mode-only" width="33.33%" alt="The back-to-top button leaving in a puff of hand-drawn clouds"><img src="readme/gem-back-to-top-dark.webp#gh-dark-mode-only" width="33.33%" alt="The back-to-top button leaving in a puff of hand-drawn clouds"><img src="readme/gem-theme-light.webp#gh-light-mode-only" width="33.33%" alt="The switch at the foot of a page fading the site to its dark theme and back"><img src="readme/gem-theme-dark.webp#gh-dark-mode-only" width="33.33%" alt="The switch at the foot of a page fading the site to its dark theme and back"></p>
 
 In discreet corners of the website, such as [About](https://sljrobin.org/about/) and
 [Photography](https://sljrobin.org/photography/), I also took pleasure in adding a few small animations. Here are three
 of them: the [checkra1n](https://checkra.in/) rook, the [AC/DC](https://www.acdc.com/) logo, and the
 balloon that carries my [Instagram](https://www.instagram.com/sljrobin/).
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="readme/obj-checkra1n-dark.svg"><img src="readme/obj-checkra1n-light.svg" width="33.33%" alt="The checkra1n rook toppling like a mated king"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="readme/obj-acdc-dark.svg"><img src="readme/obj-acdc-light.svg" width="33.33%" alt="The AC/DC logo struck by lightning now and then"></picture><a href="https://www.instagram.com/sljrobin/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/obj-balloon-dark.svg"><img src="readme/obj-balloon-light.svg" width="33.33%" alt="A hand cursor grabbing the Instagram balloon, pulling it aside and letting it swing back"></picture></a></p>
+<p><img src="readme/obj-checkra1n-light.svg#gh-light-mode-only" width="33.33%" alt="The checkra1n rook toppling like a mated king"><img src="readme/obj-checkra1n-dark.svg#gh-dark-mode-only" width="33.33%" alt="The checkra1n rook toppling like a mated king"><img src="readme/obj-acdc-light.svg#gh-light-mode-only" width="33.33%" alt="The AC/DC logo struck by lightning now and then"><img src="readme/obj-acdc-dark.svg#gh-dark-mode-only" width="33.33%" alt="The AC/DC logo struck by lightning now and then"><a href="https://www.instagram.com/sljrobin/#gh-light-mode-only"><img src="readme/obj-balloon-light.svg" width="33.33%" alt="A hand cursor grabbing the Instagram balloon, pulling it aside and letting it swing back"></a><a href="https://www.instagram.com/sljrobin/#gh-dark-mode-only"><img src="readme/obj-balloon-dark.svg" width="33.33%" alt="A hand cursor grabbing the Instagram balloon, pulling it aside and letting it swing back"></a></p>
 
 ## Credits and Copyright
 
@@ -201,7 +179,5 @@ I'm always happy to share my pictures, especially in high resolution. Feel free 
 [LinkedIn](https://www.linkedin.com/in/sljrobin), and I'll do my best to answer quickly. The photographs and the writing
 are © Simon Robin, all rights reserved.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme/photographs-dark.jpg">
-  <img src="readme/photographs-light.jpg" alt="Forty of the site's photographs in a mosaic, sorted by color from dusk pinks and oranges to greens and blues">
-</picture>
+<img src="readme/photographs-light.jpg#gh-light-mode-only" alt="Forty of the site's photographs in a mosaic, sorted by color from dusk pinks and oranges to greens and blues">
+<img src="readme/photographs-dark.jpg#gh-dark-mode-only" alt="Forty of the site's photographs in a mosaic, sorted by color from dusk pinks and oranges to greens and blues">
